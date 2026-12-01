@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-01",
+ "checkedAt": "2026-12-01T03:47:46.921Z",
+ "checks": [
+  {
+   "instrument": "NIFTY",
+   "session": "2026-12-01",
+   "roki": {
+    "open": 26032.94921875,
+    "high": 26037.30078125,
+    "low": 25933.19921875,
+    "close": 25963.44921875
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 26031.69921875,
+     "high": 26031.69921875,
+     "low": 25934.05078125,
+     "close": 25963.44921875
+    },
+    "worst": 0.022,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "NSE official index file",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "NSE file not reachable today"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "BANK NIFTY",
+   "session": "2026-12-01",
+   "roki": {
+    "open": 64361.25,
+    "high": 64362.1484375,
+    "low": 64015.1484375,
+    "close": 64285.8984375
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 64362.1484375,
+     "high": 64362.1484375,
+     "low": 64019.6015625,
+     "close": 64285.8984375
+    },
+    "worst": 0.007,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "NSE official index file",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "NSE file not reachable today"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "GOLD",
+   "session": "2026-12-01",
+   "roki": {
+    "open": 3653,
+    "high": 3661.39990234375,
+    "low": 3613.10009765625,
+    "close": 3647
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 3653,
+     "high": 3661.39990234375,
+     "low": 3613.10009765625,
+     "close": 3647
+    },
+    "worst": null,
+    "ok": null,
+    "note": "the daily bar is built from these bars"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "BTC",
+   "session": "2026-12-01",
+   "roki": {
+    "open": 59542.0078125,
+    "high": 60535.96875,
+    "low": 59228.42578125,
+    "close": 60522.171875
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 59544.078125,
+     "high": 60532.87109375,
+     "low": 59192.05859375,
+     "close": 60522.171875
+    },
+    "worst": 0.061,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 59539.81,
+     "high": 60489.19,
+     "low": 59188.94,
+     "close": 60462.99
+    },
+    "worst": 0.098,
+    "ok": true,
+    "note": "matches"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "ETH",
+   "session": "2026-12-01",
+   "roki": {
+    "open": 1663.250244140625,
+    "high": 1703.720947265625,
+    "low": 1653.058837890625,
+    "close": 1703.1300048828125
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 1663.6099853515625,
+     "high": 1705.739990234375,
+     "low": 1652.8299560546875,
+     "close": 1703.1300048828125
+    },
+    "worst": 0.118,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 1663.5,
+     "high": 1705.74,
+     "low": 1652.41,
+     "close": 1703.13
+    },
+    "worst": 0.118,
+    "ok": true,
+    "note": "matches"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "SOL",
+   "session": "2026-12-01",
+   "roki": {
+    "open": 72.4693832397461,
+    "high": 73.83269500732422,
+    "low": 71.98922729492188,
+    "close": 73.83999633789062
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 72.48999786376953,
+     "high": 73.95999908447266,
+     "low": 71.87999725341797,
+     "close": 73.83999633789062
+    },
+    "worst": 0.172,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 72.48,
+     "high": 74.01,
+     "low": 71.87,
+     "close": 73.84
+    },
+    "worst": 0.24,
+    "ok": true,
+    "note": "matches"
+   },
+   "ok": true
+  }
+ ]
+}
