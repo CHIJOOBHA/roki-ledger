@@ -1,123 +1,23 @@
 {
  "date": "2026-12-02",
- "checkedAt": "2026-12-02T11:45:48.797Z",
+ "checkedAt": "2026-12-02T22:50:10.072Z",
  "checks": [
-  {
-   "instrument": "NIFTY",
-   "session": "2026-12-02",
-   "roki": {
-    "open": 25800.69921875,
-    "high": 25813.849609375,
-    "low": 25536.80078125,
-    "close": 25670
-   },
-   "fiveMin": {
-    "source": "Yahoo 5-minute bars",
-    "bar": {
-     "open": 25800.69921875,
-     "high": 25808.94921875,
-     "low": 25537.05078125,
-     "close": 25670
-    },
-    "worst": 0.019,
-    "ok": true,
-    "note": "matches"
-   },
-   "independent": {
-    "source": "NSE official index file",
-    "bar": {
-     "open": 25800.7,
-     "high": 25813.85,
-     "low": 25536.8,
-     "close": 25670
-    },
-    "worst": 0,
-    "ok": true,
-    "note": "matches"
-   },
-   "ok": true
-  },
-  {
-   "instrument": "SENSEX",
-   "session": "2026-12-02",
-   "roki": {
-    "open": 84075.9765625,
-    "high": 84122.1015625,
-    "low": 83215.0625,
-    "close": 83630.6875
-   },
-   "fiveMin": {
-    "source": "Yahoo 5-minute bars",
-    "bar": {
-     "open": 84104.9375,
-     "high": 84351.8984375,
-     "low": 81917.7578125,
-     "close": 83630.6875
-    },
-    "worst": 1.584,
-    "ok": false,
-    "note": "differs by 1.58%"
-   },
-   "independent": {
-    "source": "-",
-    "bar": null,
-    "worst": null,
-    "ok": null,
-    "note": "no free official source for this market"
-   },
-   "ok": false
-  },
-  {
-   "instrument": "BANK NIFTY",
-   "session": "2026-12-02",
-   "roki": {
-    "open": 63955.69921875,
-    "high": 64019.8515625,
-    "low": 63239.25,
-    "close": 63785.55078125
-   },
-   "fiveMin": {
-    "source": "Yahoo 5-minute bars",
-    "bar": {
-     "open": 63948.5,
-     "high": 64011.3984375,
-     "low": 63239.25,
-     "close": 63785.55078125
-    },
-    "worst": 0.013,
-    "ok": true,
-    "note": "matches"
-   },
-   "independent": {
-    "source": "NSE official index file",
-    "bar": {
-     "open": 63955.7,
-     "high": 64019.85,
-     "low": 63239.25,
-     "close": 63785.55
-    },
-    "worst": 0,
-    "ok": true,
-    "note": "matches"
-   },
-   "ok": true
-  },
   {
    "instrument": "GOLD",
    "session": "2026-12-02",
    "roki": {
     "open": 3633,
-    "high": 3662.5,
+    "high": 3706,
     "low": 3594.800048828125,
-    "close": 3658.199951171875
+    "close": 3686.10009765625
    },
    "fiveMin": {
     "source": "Yahoo 5-minute bars",
     "bar": {
      "open": 3633,
-     "high": 3662.5,
+     "high": 3706,
      "low": 3594.800048828125,
-     "close": 3658.199951171875
+     "close": 3686.10009765625
     },
     "worst": null,
     "ok": null,
@@ -138,18 +38,18 @@
    "roki": {
     "open": 59632.44921875,
     "high": 60433.8828125,
-    "low": 59537.20703125,
-    "close": 59889.44921875
+    "low": 59057.31640625,
+    "close": 59184.30859375
    },
    "fiveMin": {
     "source": "Yahoo 5-minute bars",
     "bar": {
-     "open": 59639.0390625,
-     "high": 60639.359375,
-     "low": 59470.62109375,
-     "close": 59889.44921875
+     "open": 59639.03125,
+     "high": 60649.4296875,
+     "low": 58928.98046875,
+     "close": 59184.30859375
     },
-    "worst": 0.339,
+    "worst": 0.355,
     "ok": true,
     "note": "matches"
    },
@@ -158,8 +58,8 @@
     "bar": {
      "open": 59627.3,
      "high": 60671.97,
-     "low": 59450.45,
-     "close": 59812.39
+     "low": 58866.63,
+     "close": 59186.28
     },
     "worst": 0.392,
     "ok": true,
@@ -173,16 +73,16 @@
    "roki": {
     "open": 1661.984375,
     "high": 1688.859619140625,
-    "low": 1656.12890625,
-    "close": 1677.06005859375
+    "low": 1653.6888427734375,
+    "close": 1657.9200439453125
    },
    "fiveMin": {
     "source": "Yahoo 5-minute bars",
     "bar": {
-     "open": 1661.8699951171875,
+     "open": 1661.780029296875,
      "high": 1695.989990234375,
-     "low": 1653.06005859375,
-     "close": 1677.06005859375
+     "low": 1647.989990234375,
+     "close": 1657.9200439453125
     },
     "worst": 0.42,
     "ok": true,
@@ -193,10 +93,10 @@
     "bar": {
      "open": 1661.84,
      "high": 1696.61,
-     "low": 1652.2,
-     "close": 1677.06
+     "low": 1646.06,
+     "close": 1657.82
     },
-    "worst": 0.457,
+    "worst": 0.463,
     "ok": true,
     "note": "matches"
    },
@@ -208,18 +108,18 @@
    "roki": {
     "open": 72.41268157958984,
     "high": 73.45610809326172,
-    "low": 72.0056381225586,
-    "close": 72.31999969482422
+    "low": 71.32332611083984,
+    "close": 71.33000183105469
    },
    "fiveMin": {
     "source": "Yahoo 5-minute bars",
     "bar": {
      "open": 72.41000366210938,
-     "high": 73.62000274658203,
-     "low": 71.87999725341797,
-     "close": 72.31999969482422
+     "high": 73.62999725341797,
+     "low": 71.19000244140625,
+     "close": 71.33000183105469
     },
-    "worst": 0.223,
+    "worst": 0.236,
     "ok": true,
     "note": "matches"
    },
@@ -228,8 +128,8 @@
     "bar": {
      "open": 72.41,
      "high": 73.65,
-     "low": 71.85,
-     "close": 72.32
+     "low": 71.18,
+     "close": 71.33
     },
     "worst": 0.263,
     "ok": true,
