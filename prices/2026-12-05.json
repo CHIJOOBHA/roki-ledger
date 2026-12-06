@@ -1,5 +1,111 @@
 {
  "date": "2026-12-05",
- "checkedAt": "2026-12-04T21:28:25.132Z",
- "checks": []
+ "checkedAt": "2026-12-06T08:58:32.167Z",
+ "checks": [
+  {
+   "instrument": "BTC",
+   "session": "2026-12-05",
+   "roki": {
+    "open": 45358.2890625,
+    "high": 45844.7265625,
+    "low": 40863.9296875,
+    "close": 43018.3359375
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 45318.1796875,
+     "high": 45846.1484375,
+     "low": 40840.6484375,
+     "close": 43027.3203125
+    },
+    "worst": 0.057,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 45429.12,
+     "high": 45871.34,
+     "low": 40810.66,
+     "close": 43023.47
+    },
+    "worst": 0.131,
+    "ok": true,
+    "note": "matches"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "ETH",
+   "session": "2026-12-05",
+   "roki": {
+    "open": 1412.350341796875,
+    "high": 1425.6124267578125,
+    "low": 1245.5218505859375,
+    "close": 1327.8858642578125
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 1412.1800537109375,
+     "high": 1426.6500244140625,
+     "low": 1243.239990234375,
+     "close": 1328.06005859375
+    },
+    "worst": 0.184,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 1413.26,
+     "high": 1428.42,
+     "low": 1242.22,
+     "close": 1328.01
+    },
+    "worst": 0.266,
+    "ok": true,
+    "note": "matches"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "SOL",
+   "session": "2026-12-05",
+   "roki": {
+    "open": 57.58253479003906,
+    "high": 57.900238037109375,
+    "low": 53.32746124267578,
+    "close": 56.543460845947266
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 57.439998626708984,
+     "high": 58.040000915527344,
+     "low": 53.0099983215332,
+     "close": 56.56999969482422
+    },
+    "worst": 0.599,
+    "ok": false,
+    "note": "differs by 0.60%"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 57.54,
+     "high": 58.04,
+     "low": 52.97,
+     "close": 56.57
+    },
+    "worst": 0.675,
+    "ok": false,
+    "note": "differs by 0.67%"
+   },
+   "ok": false
+  }
+ ]
 }
