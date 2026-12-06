@@ -130,5 +130,181 @@
    },
    "t": 2.94
   }
+ },
+ {
+  "id": "GAPFADE30|US stock|lively",
+  "strategy": "GAPFADE30",
+  "market": "US stock",
+  "condition": "lively",
+  "text": "the market was lively (above 1.2× its usual range)",
+  "effect": "better",
+  "foundOn": "2026-12-06",
+  "atFound": {
+   "inside": {
+    "n": 21,
+    "wins": 13,
+    "avg": 0.639
+   },
+   "outside": {
+    "n": 24,
+    "wins": 13,
+    "avg": -0.25
+   },
+   "t": 2.01
+  }
+ },
+ {
+  "id": "BREAKOUT|crypto|with_trend",
+  "strategy": "BREAKOUT",
+  "market": "crypto",
+  "condition": "with_trend",
+  "text": "the trade was with the 50-day trend",
+  "effect": "better",
+  "foundOn": "2026-12-06",
+  "atFound": {
+   "inside": {
+    "n": 105,
+    "wins": 47,
+    "avg": 0.449
+   },
+   "outside": {
+    "n": 53,
+    "wins": 16,
+    "avg": -0.546
+   },
+   "t": 2.41
+  }
+ },
+ {
+  "id": "BREAKOUT|crypto|against_trend",
+  "strategy": "BREAKOUT",
+  "market": "crypto",
+  "condition": "against_trend",
+  "text": "the trade was against the 50-day trend",
+  "effect": "worse",
+  "foundOn": "2026-12-06",
+  "atFound": {
+   "inside": {
+    "n": 53,
+    "wins": 16,
+    "avg": -0.546
+   },
+   "outside": {
+    "n": 105,
+    "wins": 47,
+    "avg": 0.449
+   },
+   "t": -2.41
+  }
+ },
+ {
+  "id": "XFADE|crypto|with_trend",
+  "strategy": "XFADE",
+  "market": "crypto",
+  "condition": "with_trend",
+  "text": "the trade was with the 50-day trend",
+  "effect": "better",
+  "foundOn": "2026-12-06",
+  "atFound": {
+   "inside": {
+    "n": 16,
+    "wins": 6,
+    "avg": -0.172
+   },
+   "outside": {
+    "n": 13,
+    "wins": 3,
+    "avg": -2.092
+   },
+   "t": 2.1
+  }
+ },
+ {
+  "id": "XFADE|crypto|against_trend",
+  "strategy": "XFADE",
+  "market": "crypto",
+  "condition": "against_trend",
+  "text": "the trade was against the 50-day trend",
+  "effect": "worse",
+  "foundOn": "2026-12-06",
+  "atFound": {
+   "inside": {
+    "n": 13,
+    "wins": 3,
+    "avg": -2.092
+   },
+   "outside": {
+    "n": 16,
+    "wins": 6,
+    "avg": -0.172
+   },
+   "t": -2.1
+  }
+ },
+ {
+  "id": "XFADE_SKIPDAY|crypto|big_prev",
+  "strategy": "XFADE_SKIPDAY",
+  "market": "crypto",
+  "condition": "big_prev",
+  "text": "yesterday's range was big (above 1.5× normal)",
+  "effect": "worse",
+  "foundOn": "2026-12-06",
+  "atFound": {
+   "inside": {
+    "n": 9,
+    "wins": 3,
+    "avg": -2.267
+   },
+   "outside": {
+    "n": 15,
+    "wins": 6,
+    "avg": 0.077
+   },
+   "t": -2.13
+  }
+ },
+ {
+  "id": "XFADE_SKIPDAY|crypto|with_trend",
+  "strategy": "XFADE_SKIPDAY",
+  "market": "crypto",
+  "condition": "with_trend",
+  "text": "the trade was with the 50-day trend",
+  "effect": "better",
+  "foundOn": "2026-12-06",
+  "atFound": {
+   "inside": {
+    "n": 13,
+    "wins": 6,
+    "avg": 0.434
+   },
+   "outside": {
+    "n": 11,
+    "wins": 3,
+    "avg": -2.262
+   },
+   "t": 2.72
+  }
+ },
+ {
+  "id": "XFADE_SKIPDAY|crypto|against_trend",
+  "strategy": "XFADE_SKIPDAY",
+  "market": "crypto",
+  "condition": "against_trend",
+  "text": "the trade was against the 50-day trend",
+  "effect": "worse",
+  "foundOn": "2026-12-06",
+  "atFound": {
+   "inside": {
+    "n": 11,
+    "wins": 3,
+    "avg": -2.262
+   },
+   "outside": {
+    "n": 13,
+    "wins": 6,
+    "avg": 0.434
+   },
+   "t": -2.72
+  }
  }
 ]
