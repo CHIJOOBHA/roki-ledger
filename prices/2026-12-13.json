@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-13",
+ "checkedAt": "2026-12-14T15:49:19.343Z",
+ "checks": [
+  {
+   "instrument": "BNB",
+   "session": "2026-12-13",
+   "roki": {
+    "open": 449.6445617675781,
+    "high": 457.16741943359375,
+    "low": 448.0753479003906,
+    "close": 449.5088806152344
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 449.7699890136719,
+     "high": 459.6000061035156,
+     "low": 447.29998779296875,
+     "close": 449.07000732421875
+    },
+    "worst": 0.529,
+    "ok": false,
+    "note": "differs by 0.53%"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": false
+  },
+  {
+   "instrument": "BTC",
+   "session": "2026-12-13",
+   "roki": {
+    "open": 47602.0625,
+    "high": 48661.09765625,
+    "low": 47433.1796875,
+    "close": 47585.7734375
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 47621.48828125,
+     "high": 48659.1484375,
+     "low": 47418.12109375,
+     "close": 47568.3984375
+    },
+    "worst": 0.037,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 47606.49,
+     "high": 48720.72,
+     "low": 47371.53,
+     "close": 47568.4
+    },
+    "worst": 0.13,
+    "ok": true,
+    "note": "matches"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "XRP",
+   "session": "2026-12-13",
+   "roki": {
+    "open": 0.7774500250816345,
+    "high": 0.7929689884185791,
+    "low": 0.777243971824646,
+    "close": 0.7859299778938293
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 0.7773000001907349,
+     "high": 0.7940999865531921,
+     "low": 0.7767999768257141,
+     "close": 0.7853999733924866
+    },
+    "worst": 0.142,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 0.7773,
+     "high": 0.7943,
+     "low": 0.7766,
+     "close": 0.7854
+    },
+    "worst": 0.168,
+    "ok": true,
+    "note": "matches"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "ETH",
+   "session": "2026-12-13",
+   "roki": {
+    "open": 1457.7064208984375,
+    "high": 1495.2694091796875,
+    "low": 1457.4488525390625,
+    "close": 1469.527587890625
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 1457.9000244140625,
+     "high": 1495.5999755859375,
+     "low": 1457.199951171875,
+     "close": 1469
+    },
+    "worst": 0.036,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 1457.77,
+     "high": 1496.45,
+     "low": 1457.18,
+     "close": 1469.06
+    },
+    "worst": 0.079,
+    "ok": true,
+    "note": "matches"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "SOL",
+   "session": "2026-12-13",
+   "roki": {
+    "open": 57.08926010131836,
+    "high": 58.46611785888672,
+    "low": 57.067230224609375,
+    "close": 57.47429656982422
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 57.099998474121094,
+     "high": 58.56999969482422,
+     "low": 57.040000915527344,
+     "close": 57.43000030517578
+    },
+    "worst": 0.177,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "Coinbase daily candle",
+    "bar": {
+     "open": 57.08,
+     "high": 58.68,
+     "low": 57.04,
+     "close": 57.43
+    },
+    "worst": 0.364,
+    "ok": true,
+    "note": "matches"
+   },
+   "ok": true
+  }
+ ]
+}
