@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "checkedAt": "2026-12-17T18:22:42.078Z",
+ "checkedAt": "2026-12-18T06:45:30.931Z",
  "checks": [
   {
    "instrument": "TCS",
@@ -134,7 +134,7 @@
     "open": 83407.5703125,
     "high": 83669.7890625,
     "low": 82946.71875,
-    "close": 83527.40625
+    "close": 83586.546875
    },
    "fiveMin": {
     "source": "Yahoo 5-minute bars",
@@ -144,7 +144,7 @@
      "low": 82948.1171875,
      "close": 83527.40625
     },
-    "worst": 0.009,
+    "worst": 0.071,
     "ok": true,
     "note": "matches"
    },
@@ -194,7 +194,7 @@
     "open": 78.68000030517578,
     "high": 81.43000030517578,
     "low": 78.58999633789062,
-    "close": 80.75
+    "close": 80.63999938964844
    },
    "fiveMin": {
     "source": "Yahoo 5-minute bars",
@@ -202,7 +202,7 @@
      "open": 78.68000030517578,
      "high": 81.43000030517578,
      "low": 78.58999633789062,
-     "close": 80.75
+     "close": 80.63999938964844
     },
     "worst": null,
     "ok": null,
@@ -248,6 +248,276 @@
    "ok": true
   },
   {
+   "instrument": "AAPL",
+   "session": "2026-12-17",
+   "roki": {
+    "open": 326.04998779296875,
+    "high": 329.8999938964844,
+    "low": 324.9599914550781,
+    "close": 328.7300109863281
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 326.04998779296875,
+     "high": 329.8999938964844,
+     "low": 324.9599914550781,
+     "close": 328.70001220703125
+    },
+    "worst": 0.009,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "SILVER",
+   "session": "2026-12-17",
+   "roki": {
+    "open": 38.959999084472656,
+    "high": 39.4900016784668,
+    "low": 38.7599983215332,
+    "close": 39.290000915527344
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 38.959999084472656,
+     "high": 39.4900016784668,
+     "low": 38.7599983215332,
+     "close": 39.290000915527344
+    },
+    "worst": 0,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "JPM",
+   "session": "2026-12-17",
+   "roki": {
+    "open": 295.05999755859375,
+    "high": 301.55999755859375,
+    "low": 293.8299865722656,
+    "close": 300.8999938964844
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 295.010009765625,
+     "high": 301.55499267578125,
+     "low": 293.8299865722656,
+     "close": 300.94000244140625
+    },
+    "worst": 0.013,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "NVDA",
+   "session": "2026-12-17",
+   "roki": {
+    "open": 130.41000366210938,
+    "high": 138.4600067138672,
+    "low": 130.35000610351562,
+    "close": 137.77000427246094
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 132.08999633789062,
+     "high": 138.4600067138672,
+     "low": 131.57000732421875,
+     "close": 137.94900512695312
+    },
+    "worst": 0.927,
+    "ok": false,
+    "note": "differs by 0.93%"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": false
+  },
+  {
+   "instrument": "S&P 500",
+   "session": "2026-12-17",
+   "roki": {
+    "open": 7055.47021484375,
+    "high": 7198.5,
+    "low": 7055.47021484375,
+    "close": 7196.60009765625
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 7055.47021484375,
+     "high": 7198.0400390625,
+     "low": 7055.47021484375,
+     "close": 7198.0400390625
+    },
+    "worst": 0.02,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "AMZN",
+   "session": "2026-12-17",
+   "roki": {
+    "open": 254.8000030517578,
+    "high": 260.29998779296875,
+    "low": 253.8699951171875,
+    "close": 259.42999267578125
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 254.6699981689453,
+     "high": 260.29998779296875,
+     "low": 253.8699951171875,
+     "close": 259.6000061035156
+    },
+    "worst": 0.065,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "MSFT",
+   "session": "2026-12-17",
+   "roki": {
+    "open": 431.2900085449219,
+    "high": 441.9599914550781,
+    "low": 430.9100036621094,
+    "close": 439.20001220703125
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 433.6499938964844,
+     "high": 441.95989990234375,
+     "low": 431.20001220703125,
+     "close": 439.510009765625
+    },
+    "worst": 0.071,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "DOW",
+   "session": "2026-12-17",
+   "roki": {
+    "open": 48230.26953125,
+    "high": 48985.30078125,
+    "low": 48154.671875,
+    "close": 48973.7890625
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 48230.26953125,
+     "high": 48982.01953125,
+     "low": 48154.671875,
+     "close": 48982.01953125
+    },
+    "worst": 0.017,
+    "ok": true,
+    "note": "matches"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  },
+  {
+   "instrument": "GOLD",
+   "session": "2026-12-17",
+   "roki": {
+    "open": 3675.800048828125,
+    "high": 3739.10009765625,
+    "low": 3671,
+    "close": 3714.199951171875
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 3675.800048828125,
+     "high": 3739.10009765625,
+     "low": 3671,
+     "close": 3714.199951171875
+    },
+    "worst": null,
+    "ok": null,
+    "note": "the daily bar is built from these bars"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  },
+  {
    "instrument": "NIFTY",
    "session": "2026-12-17",
    "roki": {
@@ -277,141 +547,6 @@
      "close": 25660.25
     },
     "worst": 0,
-    "ok": true,
-    "note": "matches"
-   },
-   "ok": true
-  },
-  {
-   "instrument": "GOLD",
-   "session": "2026-12-17",
-   "roki": {
-    "open": 3675.800048828125,
-    "high": 3734.199951171875,
-    "low": 3671,
-    "close": 3732.60009765625
-   },
-   "fiveMin": {
-    "source": "Yahoo 5-minute bars",
-    "bar": {
-     "open": 3675.800048828125,
-     "high": 3734.199951171875,
-     "low": 3671,
-     "close": 3732.60009765625
-    },
-    "worst": null,
-    "ok": null,
-    "note": "the daily bar is built from these bars"
-   },
-   "independent": {
-    "source": "-",
-    "bar": null,
-    "worst": null,
-    "ok": null,
-    "note": "no free official source for this market"
-   },
-   "ok": true
-  },
-  {
-   "instrument": "BTC",
-   "session": "2026-12-17",
-   "roki": {
-    "open": 43981.73828125,
-    "high": 46411.39453125,
-    "low": 43844.63671875,
-    "close": 46251.98828125
-   },
-   "fiveMin": {
-    "source": "Yahoo 5-minute bars",
-    "bar": {
-     "open": 43987.53125,
-     "high": 46438.80859375,
-     "low": 43810.55859375,
-     "close": 46251.98828125
-    },
-    "worst": 0.078,
-    "ok": true,
-    "note": "matches"
-   },
-   "independent": {
-    "source": "Coinbase daily candle",
-    "bar": {
-     "open": 43982.3,
-     "high": 46444.44,
-     "low": 43810.55,
-     "close": 46259.8
-    },
-    "worst": 0.078,
-    "ok": true,
-    "note": "matches"
-   },
-   "ok": true
-  },
-  {
-   "instrument": "ETH",
-   "session": "2026-12-17",
-   "roki": {
-    "open": 1358.6888427734375,
-    "high": 1499.8355712890625,
-    "low": 1354.890380859375,
-    "close": 1486.9100341796875
-   },
-   "fiveMin": {
-    "source": "Yahoo 5-minute bars",
-    "bar": {
-     "open": 1359.18994140625,
-     "high": 1503.72998046875,
-     "low": 1354.050048828125,
-     "close": 1486.9100341796875
-    },
-    "worst": 0.259,
-    "ok": true,
-    "note": "matches"
-   },
-   "independent": {
-    "source": "Coinbase daily candle",
-    "bar": {
-     "open": 1359.04,
-     "high": 1506.6,
-     "low": 1353.88,
-     "close": 1486.98
-    },
-    "worst": 0.449,
-    "ok": true,
-    "note": "matches"
-   },
-   "ok": true
-  },
-  {
-   "instrument": "SOL",
-   "session": "2026-12-17",
-   "roki": {
-    "open": 54.15415573120117,
-    "high": 58.42249298095703,
-    "low": 54.043914794921875,
-    "close": 58.2400016784668
-   },
-   "fiveMin": {
-    "source": "Yahoo 5-minute bars",
-    "bar": {
-     "open": 54.150001525878906,
-     "high": 58.560001373291016,
-     "low": 53.95000076293945,
-     "close": 58.2400016784668
-    },
-    "worst": 0.235,
-    "ok": true,
-    "note": "matches"
-   },
-   "independent": {
-    "source": "Coinbase daily candle",
-    "bar": {
-     "open": 54.15,
-     "high": 58.6,
-     "low": 53.94,
-     "close": 58.22
-    },
-    "worst": 0.303,
     "ok": true,
     "note": "matches"
    },
