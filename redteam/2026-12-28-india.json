@@ -1,0 +1,298 @@
+{
+ "session": "2026-12-28",
+ "group": "india",
+ "lockedAtIST": "25 Dec 2026, 1:33 pm IST",
+ "lockedAt": "2026-12-25T08:03:38.530Z",
+ "brain": "d63856a4b1f8032d",
+ "how": "For each plan, the openings that made the same plan fail in 5 years of this market's own history. Scored after the session.",
+ "plans": [
+  {
+   "plan": "N_H",
+   "instrument": "NIFTY",
+   "session": "2026-12-28",
+   "call": "High holds (72%)"
+  },
+  {
+   "plan": "N_L",
+   "instrument": "NIFTY",
+   "session": "2026-12-28",
+   "call": "Low breaks (61%)"
+  },
+  {
+   "plan": "N_H",
+   "instrument": "SENSEX",
+   "session": "2026-12-28",
+   "call": "High holds (88%)"
+  },
+  {
+   "plan": "N_L",
+   "instrument": "SENSEX",
+   "session": "2026-12-28",
+   "call": "Low breaks (75%)"
+  },
+  {
+   "plan": "XFADE",
+   "instrument": "SENSEX",
+   "session": "2026-12-28",
+   "call": "Extreme-close fade: buy at the open"
+  },
+  {
+   "plan": "N_H",
+   "instrument": "BANK NIFTY",
+   "session": "2026-12-28",
+   "call": "High breaks (64%)"
+  },
+  {
+   "plan": "N_L",
+   "instrument": "BANK NIFTY",
+   "session": "2026-12-28",
+   "call": "Low holds (64%)"
+  },
+  {
+   "plan": "N_L",
+   "instrument": "HDFCBANK",
+   "session": "2026-12-28",
+   "call": "Low holds (65%)"
+  },
+  {
+   "plan": "N_H",
+   "instrument": "INFY",
+   "session": "2026-12-28",
+   "call": "High holds (61%)"
+  },
+  {
+   "plan": "N_L",
+   "instrument": "INFY",
+   "session": "2026-12-28",
+   "call": "Low breaks (63%)"
+  }
+ ],
+ "doubts": [
+  {
+   "plan": "N_H",
+   "instrument": "NIFTY",
+   "session": "2026-12-28",
+   "call": "High holds (72%)",
+   "band": 4,
+   "openFrom": 25414.2779296875,
+   "openTo": null,
+   "when": "opens above 25,414.28 (more than half a normal day above yesterday's close)",
+   "right": 0.318,
+   "overall": 0.778,
+   "n": 22,
+   "text": "If NIFTY opens above 25,414.28 (more than half a normal day above yesterday's close), the call \"High holds (72%)\" was right only 32% of the time on such openings (22 days in 5 years)."
+  },
+  {
+   "plan": "N_L",
+   "instrument": "NIFTY",
+   "session": "2026-12-28",
+   "call": "Low breaks (61%)",
+   "band": 4,
+   "openFrom": 25414.2779296875,
+   "openTo": null,
+   "when": "opens above 25,414.28 (more than half a normal day above yesterday's close)",
+   "right": 0.136,
+   "overall": 0.714,
+   "n": 22,
+   "text": "If NIFTY opens above 25,414.28 (more than half a normal day above yesterday's close), the call \"Low breaks (61%)\" was right only 14% of the time on such openings (22 days in 5 years)."
+  },
+  {
+   "plan": "N_H",
+   "instrument": "SENSEX",
+   "session": "2026-12-28",
+   "call": "High holds (88%)",
+   "band": 4,
+   "openFrom": 82629.456640625,
+   "openTo": null,
+   "when": "opens above 82,629.46 (more than half a normal day above yesterday's close)",
+   "right": 0.092,
+   "overall": 0.478,
+   "n": 163,
+   "text": "If SENSEX opens above 82,629.46 (more than half a normal day above yesterday's close), the call \"High holds (88%)\" was right only 9% of the time on such openings (163 days in 5 years)."
+  },
+  {
+   "plan": "N_H",
+   "instrument": "SENSEX",
+   "session": "2026-12-28",
+   "call": "High holds (88%)",
+   "band": 3,
+   "openFrom": 82314.2791796875,
+   "openTo": 82629.456640625,
+   "when": "opens between 82,314.28 and 82,629.46 (a little above yesterday's close)",
+   "right": 0.288,
+   "overall": 0.478,
+   "n": 365,
+   "text": "If SENSEX opens between 82,314.28 and 82,629.46 (a little above yesterday's close), the call \"High holds (88%)\" was right only 29% of the time on such openings (365 days in 5 years)."
+  },
+  {
+   "plan": "N_L",
+   "instrument": "SENSEX",
+   "session": "2026-12-28",
+   "call": "Low breaks (75%)",
+   "band": 4,
+   "openFrom": 82629.456640625,
+   "openTo": null,
+   "when": "opens above 82,629.46 (more than half a normal day above yesterday's close)",
+   "right": 0.098,
+   "overall": 0.478,
+   "n": 163,
+   "text": "If SENSEX opens above 82,629.46 (more than half a normal day above yesterday's close), the call \"Low breaks (75%)\" was right only 10% of the time on such openings (163 days in 5 years)."
+  },
+  {
+   "plan": "N_L",
+   "instrument": "SENSEX",
+   "session": "2026-12-28",
+   "call": "Low breaks (75%)",
+   "band": 3,
+   "openFrom": 82314.2791796875,
+   "openTo": 82629.456640625,
+   "when": "opens between 82,314.28 and 82,629.46 (a little above yesterday's close)",
+   "right": 0.296,
+   "overall": 0.478,
+   "n": 365,
+   "text": "If SENSEX opens between 82,314.28 and 82,629.46 (a little above yesterday's close), the call \"Low breaks (75%)\" was right only 30% of the time on such openings (365 days in 5 years)."
+  },
+  {
+   "plan": "XFADE",
+   "instrument": "SENSEX",
+   "session": "2026-12-28",
+   "call": "Extreme-close fade: buy at the open",
+   "band": 3,
+   "openFrom": 82314.2791796875,
+   "openTo": 82629.456640625,
+   "when": "opens between 82,314.28 and 82,629.46 (a little above yesterday's close)",
+   "right": 0.526,
+   "overall": 0.531,
+   "avgPct": -0.128,
+   "n": 19,
+   "text": "If SENSEX opens between 82,314.28 and 82,629.46 (a little above yesterday's close), the buy at the open won only 53% of the time and lost 0.13% a trade on average after costs (19 days in 5 years)."
+  },
+  {
+   "plan": "XFADE",
+   "instrument": "SENSEX",
+   "session": "2026-12-28",
+   "call": "Extreme-close fade: buy at the open",
+   "band": 1,
+   "openFrom": 81728.949609375,
+   "openTo": 82044.1270703125,
+   "when": "opens between 81,728.95 and 82,044.13 (a little below yesterday's close)",
+   "right": 0.526,
+   "overall": 0.531,
+   "avgPct": -0.071,
+   "n": 19,
+   "text": "If SENSEX opens between 81,728.95 and 82,044.13 (a little below yesterday's close), the buy at the open won only 53% of the time and lost 0.07% a trade on average after costs (19 days in 5 years)."
+  },
+  {
+   "plan": "N_H",
+   "instrument": "BANK NIFTY",
+   "session": "2026-12-28",
+   "call": "High breaks (64%)",
+   "band": 0,
+   "openFrom": null,
+   "openTo": 62522.9013671875,
+   "when": "opens below 62,522.9 (more than half a normal day below yesterday's close)",
+   "right": 0.087,
+   "overall": 0.552,
+   "n": 23,
+   "text": "If BANK NIFTY opens below 62,522.9 (more than half a normal day below yesterday's close), the call \"High breaks (64%)\" was right only 9% of the time on such openings (23 days in 5 years)."
+  },
+  {
+   "plan": "N_H",
+   "instrument": "BANK NIFTY",
+   "session": "2026-12-28",
+   "call": "High breaks (64%)",
+   "band": 1,
+   "openFrom": 62522.9013671875,
+   "openTo": 62840.84150390625,
+   "when": "opens between 62,522.9 and 62,840.84 (a little below yesterday's close)",
+   "right": 0.237,
+   "overall": 0.552,
+   "n": 38,
+   "text": "If BANK NIFTY opens between 62,522.9 and 62,840.84 (a little below yesterday's close), the call \"High breaks (64%)\" was right only 24% of the time on such openings (38 days in 5 years)."
+  },
+  {
+   "plan": "N_L",
+   "instrument": "BANK NIFTY",
+   "session": "2026-12-28",
+   "call": "Low holds (64%)",
+   "band": 0,
+   "openFrom": null,
+   "openTo": 62522.9013671875,
+   "when": "opens below 62,522.9 (more than half a normal day below yesterday's close)",
+   "right": 0.13,
+   "overall": 0.514,
+   "n": 23,
+   "text": "If BANK NIFTY opens below 62,522.9 (more than half a normal day below yesterday's close), the call \"Low holds (64%)\" was right only 13% of the time on such openings (23 days in 5 years)."
+  },
+  {
+   "plan": "N_L",
+   "instrument": "BANK NIFTY",
+   "session": "2026-12-28",
+   "call": "Low holds (64%)",
+   "band": 1,
+   "openFrom": 62522.9013671875,
+   "openTo": 62840.84150390625,
+   "when": "opens between 62,522.9 and 62,840.84 (a little below yesterday's close)",
+   "right": 0.211,
+   "overall": 0.514,
+   "n": 38,
+   "text": "If BANK NIFTY opens between 62,522.9 and 62,840.84 (a little below yesterday's close), the call \"Low holds (64%)\" was right only 21% of the time on such openings (38 days in 5 years)."
+  },
+  {
+   "plan": "N_L",
+   "instrument": "HDFCBANK",
+   "session": "2026-12-28",
+   "call": "Low holds (65%)",
+   "band": 0,
+   "openFrom": null,
+   "openTo": 852.2049896240235,
+   "when": "opens below 852.2 (more than half a normal day below yesterday's close)",
+   "right": 0.048,
+   "overall": 0.5,
+   "n": 21,
+   "text": "If HDFCBANK opens below 852.2 (more than half a normal day below yesterday's close), the call \"Low holds (65%)\" was right only 5% of the time on such openings (21 days in 5 years)."
+  },
+  {
+   "plan": "N_L",
+   "instrument": "HDFCBANK",
+   "session": "2026-12-28",
+   "call": "Low holds (65%)",
+   "band": 1,
+   "openFrom": 852.2049896240235,
+   "openTo": 857.5214883422851,
+   "when": "opens between 852.2 and 857.52 (a little below yesterday's close)",
+   "right": 0.322,
+   "overall": 0.5,
+   "n": 59,
+   "text": "If HDFCBANK opens between 852.2 and 857.52 (a little below yesterday's close), the call \"Low holds (65%)\" was right only 32% of the time on such openings (59 days in 5 years)."
+  },
+  {
+   "plan": "N_H",
+   "instrument": "INFY",
+   "session": "2026-12-28",
+   "call": "High holds (61%)",
+   "band": 4,
+   "openFrom": 1096.4249938964845,
+   "openTo": null,
+   "when": "opens above 1,096.42 (more than half a normal day above yesterday's close)",
+   "right": 0.205,
+   "overall": 0.696,
+   "n": 39,
+   "text": "If INFY opens above 1,096.42 (more than half a normal day above yesterday's close), the call \"High holds (61%)\" was right only 21% of the time on such openings (39 days in 5 years)."
+  },
+  {
+   "plan": "N_L",
+   "instrument": "INFY",
+   "session": "2026-12-28",
+   "call": "Low breaks (63%)",
+   "band": 4,
+   "openFrom": 1096.4249938964845,
+   "openTo": null,
+   "when": "opens above 1,096.42 (more than half a normal day above yesterday's close)",
+   "right": 0.103,
+   "overall": 0.686,
+   "n": 39,
+   "text": "If INFY opens above 1,096.42 (more than half a normal day above yesterday's close), the call \"Low breaks (63%)\" was right only 10% of the time on such openings (39 days in 5 years)."
+  }
+ ]
+}

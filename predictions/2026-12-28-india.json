@@ -1,0 +1,90 @@
+{
+ "session": "2026-12-28",
+ "group": "india",
+ "lockedAtIST": "25 Dec 2026, 1:33 pm IST",
+ "lockedAt": "2026-12-25T08:03:38.530Z",
+ "brain": "d63856a4b1f8032d",
+ "predictions": [
+  {
+   "instrument": "BANK NIFTY",
+   "question": "N_H",
+   "call": "High breaks (64%)",
+   "chance": 0.64,
+   "madeAt": "2026-12-25T02:51:38.517Z",
+   "sessionStartsIST": "28 Dec 2026, 9:15 am IST",
+   "lockedBeforeStartMin": 4061
+  },
+  {
+   "instrument": "BANK NIFTY",
+   "question": "N_L",
+   "call": "Low holds (64%)",
+   "chance": 0.36,
+   "madeAt": "2026-12-25T02:51:38.517Z",
+   "sessionStartsIST": "28 Dec 2026, 9:15 am IST",
+   "lockedBeforeStartMin": 4061
+  },
+  {
+   "instrument": "HDFCBANK",
+   "question": "N_L",
+   "call": "Low holds (65%)",
+   "chance": 0.34615384615384615,
+   "madeAt": "2026-12-25T02:51:38.517Z",
+   "sessionStartsIST": "28 Dec 2026, 9:15 am IST",
+   "lockedBeforeStartMin": 4061
+  },
+  {
+   "instrument": "INFY",
+   "question": "N_H",
+   "call": "High holds (61%)",
+   "chance": 0.38571428571428573,
+   "madeAt": "2026-12-25T02:51:38.517Z",
+   "sessionStartsIST": "28 Dec 2026, 9:15 am IST",
+   "lockedBeforeStartMin": 4061
+  },
+  {
+   "instrument": "INFY",
+   "question": "N_L",
+   "call": "Low breaks (63%)",
+   "chance": 0.6285714285714286,
+   "madeAt": "2026-12-25T02:51:38.517Z",
+   "sessionStartsIST": "28 Dec 2026, 9:15 am IST",
+   "lockedBeforeStartMin": 4061
+  },
+  {
+   "instrument": "NIFTY",
+   "question": "N_H",
+   "call": "High holds (72%)",
+   "chance": 0.2777777777777778,
+   "madeAt": "2026-12-25T02:51:38.517Z",
+   "sessionStartsIST": "28 Dec 2026, 9:15 am IST",
+   "lockedBeforeStartMin": 4061
+  },
+  {
+   "instrument": "NIFTY",
+   "question": "N_L",
+   "call": "Low breaks (61%)",
+   "chance": 0.6111111111111112,
+   "madeAt": "2026-12-25T02:51:38.517Z",
+   "sessionStartsIST": "28 Dec 2026, 9:15 am IST",
+   "lockedBeforeStartMin": 4061
+  },
+  {
+   "instrument": "SENSEX",
+   "question": "N_H",
+   "call": "High holds (88%)",
+   "chance": 0.125,
+   "madeAt": "2026-12-25T02:51:38.517Z",
+   "sessionStartsIST": "28 Dec 2026, 9:15 am IST",
+   "lockedBeforeStartMin": 4061
+  },
+  {
+   "instrument": "SENSEX",
+   "question": "N_L",
+   "call": "Low breaks (75%)",
+   "chance": 0.75,
+   "madeAt": "2026-12-25T02:51:38.517Z",
+   "sessionStartsIST": "28 Dec 2026, 9:15 am IST",
+   "lockedBeforeStartMin": 4061
+  }
+ ]
+}
