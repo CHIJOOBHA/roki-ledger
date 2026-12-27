@@ -372,5 +372,27 @@
    },
    "t": 2.32
   }
+ },
+ {
+  "id": "BREAKOUT|commodity|quiet",
+  "strategy": "BREAKOUT",
+  "market": "commodity",
+  "condition": "quiet",
+  "text": "the market was quiet (below 0.8× its usual range)",
+  "effect": "better",
+  "foundOn": "2026-12-27",
+  "atFound": {
+   "inside": {
+    "n": 29,
+    "wins": 21,
+    "avg": 0.68
+   },
+   "outside": {
+    "n": 66,
+    "wins": 28,
+    "avg": -0.16
+   },
+   "t": 2.2
+  }
  }
 ]
