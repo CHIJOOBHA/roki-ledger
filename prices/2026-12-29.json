@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-29",
+ "checkedAt": "2026-12-28T23:20:12.878Z",
+ "checks": [
+  {
+   "instrument": "GOLD",
+   "session": "2026-12-29",
+   "roki": {
+    "open": 3609.300048828125,
+    "high": 3609.300048828125,
+    "low": 3605.5,
+    "close": 3608.5
+   },
+   "fiveMin": {
+    "source": "Yahoo 5-minute bars",
+    "bar": {
+     "open": 3609.300048828125,
+     "high": 3609.300048828125,
+     "low": 3605.5,
+     "close": 3608.5
+    },
+    "worst": null,
+    "ok": null,
+    "note": "the daily bar is built from these bars"
+   },
+   "independent": {
+    "source": "-",
+    "bar": null,
+    "worst": null,
+    "ok": null,
+    "note": "no free official source for this market"
+   },
+   "ok": true
+  }
+ ]
+}
